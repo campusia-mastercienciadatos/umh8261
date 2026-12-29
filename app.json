@@ -1,0 +1,89 @@
+{
+ "codigo": "8261",
+ "version": "1.0.0",
+ "asignatura": {
+  "es": "Inteligencia artificial en optimización",
+  "en": "Artificial intelligence in optimization",
+  "pt": "Inteligência artificial em otimização"
+ },
+ "title": {
+  "es": "umh8261 · Inteligencia artificial en optimización",
+  "en": "umh8261 · Artificial intelligence in optimization",
+  "pt": "umh8261 · Inteligência artificial em otimização"
+ },
+ "eyebrow": {
+  "es": "UMH 8261 · Máster Universitario en Estadística Computacional y Ciencia de Datos para la Toma de Decisiones",
+  "en": "UMH 8261 · Master's Degree in Computational Statistics and Data Science for Decision Making",
+  "pt": "UMH 8261 · Mestrado Universitário em Estatística Computacional e Ciência de Dados para a Tomada de Decisões"
+ },
+ "h1": {
+  "es": "Buenas soluciones <em>cuando la óptima es inalcanzable</em>",
+  "en": "Good solutions <em>when the best is out of reach</em>",
+  "pt": "Boas soluções <em>quando a ótima é inalcançável</em>"
+ },
+ "lede": {
+  "es": "Siete laboratorios para manejar heurísticas, metaheurísticas y matheurísticas: llena una mochila contra un algoritmo voraz, desenreda rutas con 2-opt, enfría un recocido simulado, haz evolucionar una población y mueve puntos en un frente de Pareto. Primero predices, luego lo compruebas y después practicas con retos corregidos por código. Funciona sin clave de IA.",
+  "en": "Seven labs to work with heuristics, metaheuristics and matheuristics: fill a knapsack against a greedy algorithm, untangle routes with 2-opt, cool down a simulated annealing, evolve a population and move points on a Pareto front. First you predict, then you check, and then you practise with challenges marked by code. Works without an AI key.",
+  "pt": "Sete laboratórios para trabalhar com heurísticas, meta-heurísticas e mateheurísticas: encha uma mochila contra um algoritmo guloso, desenrede rotas com 2-opt, arrefeça um recozimento simulado, faça evoluir uma população e mova pontos numa frente de Pareto. Primeiro prevê, depois comprova e a seguir pratica com desafios corrigidos por código. Funciona sem chave de IA."
+ },
+ "que": {
+  "es": "Siete laboratorios interactivos de apoyo a Inteligencia artificial en optimización (UMH 8261): construcción voraz, búsqueda local, recocido simulado, GRASP, algoritmos genéticos, optimización multiobjetivo y matheurísticas.",
+  "en": "Seven interactive labs supporting Artificial intelligence in optimization (UMH 8261): greedy construction, local search, simulated annealing, GRASP, genetic algorithms, multi-objective optimization and matheuristics.",
+  "pt": "Sete laboratórios interativos de apoio a Inteligência artificial em otimização (UMH 8261): construção gulosa, pesquisa local, recozimento simulado, GRASP, algoritmos genéticos, otimização multiobjetivo e mateheurísticas."
+ },
+ "modelo": {
+  "es": "Las instancias son pequeñas y simuladas, para poder comparar con el óptimo exacto. Lo que se ve en ellas ilustra cada método, pero no demuestra qué algoritmo es mejor en un problema real.",
+  "en": "The instances are small and simulated, so that they can be compared with the exact optimum. What you see in them illustrates each method, but does not prove which algorithm is better on a real problem.",
+  "pt": "As instâncias são pequenas e simuladas, para poderem ser comparadas com o ótimo exato. O que se vê nelas ilustra cada método, mas não demonstra qual o algoritmo melhor num problema real."
+ },
+ "tutor": "No afirmes que una metaheurística garantiza el óptimo ni que un algoritmo es siempre mejor que otro.",
+ "desc": {
+  "es": "Heurísticas, metaheurísticas y matheurísticas en siete laboratorios: mochila, viajante, recocido simulado, GRASP, genéticos y Pareto.",
+  "en": "Heuristics, metaheuristics and matheuristics in seven labs: knapsack, travelling salesman, simulated annealing, GRASP, genetic algorithms and Pareto.",
+  "pt": "Heurísticas, meta-heurísticas e mateheurísticas em sete laboratórios: mochila, caixeiro-viajante, recozimento simulado, GRASP, genéticos e Pareto."
+ },
+ "icono": "route",
+ "autores": [
+  {
+   "nombre": "Fernando",
+   "apellidos": "Borrás Rocher",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-5519-4573"
+  },
+  {
+   "nombre": "Javier",
+   "apellidos": "Alcaraz Soria",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0002-3526-508X"
+  },
+  {
+   "nombre": "José Juan",
+   "apellidos": "López Espín",
+   "afiliacion": "Universidad Miguel Hernández de Elche",
+   "orcid": "0000-0001-6496-4018"
+  }
+ ],
+ "guia": {
+  "ra_es": [
+   "Aprender técnicas avanzadas para la resolución de problemas de optimización combinatoria",
+   "Aprender a diseñar, implementar y aplicar técnicas metaheurísticas",
+   "Aprender a diseñar, implementar y aplicar técnicas heurísticas"
+  ],
+  "ra_en": [
+   "To learn advanced techniques for solving combinatorial optimization problems",
+   "To learn to design, implement, and apply metaheuristic techniques",
+   "To learn to design, implement, and apply heuristic techniques"
+  ],
+  "ud_es": [
+   "Técnicas heurísticas",
+   "Técnicas metaheurísticas",
+   "Técnicas metaheurísticas multi-objetivo"
+  ],
+  "ud_en": [
+   "Heuristic techniques",
+   "Metaheuristic techniques",
+   "Multi-objective metaheuristic techniques"
+  ],
+  "val": "29/06/2026"
+ }
+}
